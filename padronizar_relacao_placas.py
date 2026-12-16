@@ -31,8 +31,13 @@ REGRAS_TRANSPORTADOR = [
 
     # Transportadores
     ("PACHECO", "PACHECO E PACHECO"),
+    ("DGARCIA TRANSPORTES" , "D GARCIA TRANSPORTES"),
+    ("ACRION EXPRESS LOGISTICA E TRANSPORTES LTDA", "Acrion Express Logistica"),
+    ("ACRION EXPRESS", "Acrion Express Logistica"),
+    ("ACRIO EXPRESS", "Acrion Express Logistica"),
     ("CEOS", "CEOS EXPRESS"),
     ("EVEZEN", "EVEZEN LTDA"),
+    ("DAY TRANSPORTES", "DAY TRANSPORTES LTDA"),
     ("FS VLMR", "FS VLMR"),
     ("SAMY", "Samy Transportes Ltda"),
     ("EASY CARGO", "EASY CARGO SOLUÇOES"),
@@ -46,6 +51,7 @@ REGRAS_TRANSPORTADOR = [
     ("MULLER ENXOVAIS", "MULLER ENXOVAIS LTDA"),
     ("DEBORA", "DEBORA TRANSPORTES"),
     ("BBR AGROLOG", "BBR Agrolog Ltda"),
+    ("BBR AGROL", "BBR Agrolog Ltda"),
     ("VLX", "VLX LOGISTICA LTDA"),
     ("GF LOGISTICA", "GF LOGISTICA LTDA"),
     ("MAXXLOG", "MAXXLOG LOGISTICA"),
